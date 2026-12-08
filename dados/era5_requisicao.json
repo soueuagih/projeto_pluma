@@ -1,0 +1,40 @@
+{
+  "dataset": "reanalysis-era5-single-levels",
+  "request": {
+    "product_type": [
+      "reanalysis"
+    ],
+    "variable": [
+      "10m_u_component_of_wind",
+      "10m_v_component_of_wind",
+      "2m_temperature"
+    ],
+    "year": [
+      "2025"
+    ],
+    "month": [
+      "04"
+    ],
+    "day": [
+      "06"
+    ],
+    "time": [
+      "15:00",
+      "16:00",
+      "17:00",
+      "18:00",
+      "19:00",
+      "20:00",
+      "21:00",
+      "22:00"
+    ],
+    "area": [
+      -18.98,
+      -43.03,
+      -19.98,
+      -42.03
+    ],
+    "data_format": "netcdf",
+    "download_format": "unarchived"
+  }
+}

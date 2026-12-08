@@ -1,0 +1,21 @@
+{
+  "modelo_base": "yolo11n.pt",
+  "data": "/content/drive/MyDrive/projeto_pluma/yolo_dataset/data.yaml",
+  "imgsz": 640,
+  "epochs": 50,
+  "batch": 16,
+  "seed": 42,
+  "deterministic": true,
+  "patience": 20,
+  "fliplr": 0.5,
+  "flipud": 0.0,
+  "degrees": 0.0,
+  "scale": 0.5,
+  "hsv_h": 0.015,
+  "hsv_s": 0.5,
+  "hsv_v": 0.4,
+  "mosaic": 1.0,
+  "workers": 2,
+  "ultralytics": "8.4.228",
+  "torch": "2.14.1+cu130"
+}

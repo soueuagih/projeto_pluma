@@ -1,0 +1,29 @@
+{
+  "video_id": "video01",
+  "arquivo_video": "video_teste.mp4",
+  "fonte": "https://www.youtube.com/shorts/bFpk72zPsTc",
+  "camera": "Celular não identificado, resolução 1080x1920, 30 fps",
+  "condicoes_captura": "Céu predominantemente azul, com presença de nuvens; iluminação solar direta; câmera aparentemente em mãos.",
+  "data_hora_local_inicio": "2025-04-06 15:00:00",
+  "fuso_original": "America/Sao_Paulo",
+  "incerteza_horario_min": 30,
+  "lat_camera": -19.47953,
+  "lon_camera": -42.52894,
+  "incerteza_posicao_m": 30,
+  "lat_alvo": null,
+  "lon_alvo": null,
+  "azimute_camera_graus": 215,
+  "incerteza_azimute_graus": 25,
+  "fonte_pluma_px": [
+    null,
+    null
+  ],
+  "observacao": "Análise referente ao primeiro trecho do vídeo. Data e horário estimados; localização e orientação da câmera ainda não confirmadas.",
+  "fps_video": 30.0,
+  "n_quadros_video": 358,
+  "largura_px": 1080,
+  "altura_px": 1920,
+  "duracao_s": 11.933333333333334,
+  "sha256_video": "251d5fe8c4038e14af24538f1508e7960e12b6a9a4078bbce385a0240edde9c4",
+  "inicio_utc": "2025-04-06 18:00:00+00:00"
+}

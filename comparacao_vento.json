@@ -1,0 +1,25 @@
+{
+  "vento_m_s": 4.164667187519627,
+  "vento_para_onde_vai_graus": 9.202268818445077,
+  "lado_pluma_observado": "direita",
+  "faixa_azimute_compativel": [
+    189.20226881844508,
+    9.202268818445077
+  ],
+  "camera_domina_deslocamento": true,
+  "azimute_camera": 215,
+  "azimute_incerteza": 25,
+  "compativel_az_menos_inc_nominal_mais_inc": [
+    true,
+    true,
+    true
+  ],
+  "compativel_por_deslocamento_horario": {
+    "-2": true,
+    "-1": true,
+    "0": true,
+    "1": true,
+    "2": true
+  },
+  "veredito": "COMPAT\u00cdVEL, mesmo considerando a incerteza do azimute"
+}
